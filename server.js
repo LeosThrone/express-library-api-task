@@ -3,6 +3,7 @@ const bookRoutes = require('./routes/bookRoutes');
 const express = require('express');
 
 const app = express();
+app.use(express.json());
 app.use('/books', bookRoutes);
 
 app.get('/',(req,res)=>{
