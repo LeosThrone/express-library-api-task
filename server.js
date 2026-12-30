@@ -1,8 +1,11 @@
 //Task 1
 const bookRoutes = require('./routes/bookRoutes');
 const express = require('express');
+const logger = require('./middleware/logger');
 
 const app = express();
+
+app.use(logger);
 app.use(express.json());
 app.use('/books', bookRoutes);
 
