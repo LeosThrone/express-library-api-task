@@ -7,6 +7,7 @@ const app = express();
 
 app.use(logger);
 app.use(express.json());
+app.use(express.static('public'));
 app.use('/books', bookRoutes);
 
 app.get('/',(req,res)=>{
